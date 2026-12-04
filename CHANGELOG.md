@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/Mirage/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([0731eae](https://www.github.com/JaCraig/Mirage/commit/0731eae6751f3901f68593be947cdf624584b5ef))
+
+### Other
+
+* Merge pull request #454 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([05335ed](https://www.github.com/JaCraig/Mirage/commit/05335ed5e18f3d4852b9f96b5d69d15ea171c450))
+* Change Dependabot workflow trigger to pull_request ([389e0c3](https://www.github.com/JaCraig/Mirage/commit/389e0c3728db13e3402fa8841c71dda0dda6ad7f))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/Mirage/releases/tag/v6.0.0) (2026-11-13)
 
